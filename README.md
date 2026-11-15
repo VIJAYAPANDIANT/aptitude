@@ -3,6 +3,7 @@
 [![LaTeX Renderable](https://img.shields.io/badge/LaTeX-Renderable-brightgreen.svg)](#)
 [![Solved Questions](https://img.shields.io/badge/Solved%20Questions-340-blue.svg)](#)
 [![Master Formula Sheet](https://img.shields.io/badge/Master%20Formula%20Sheet-21%20Pages%20PDF-brightgreen.svg)](./Aptitude_Master_Formula_and_Tricks_Sheet.pdf)
+[![All-in-One Notes](https://img.shields.io/badge/All--in--One%20Lecture%20PDF-107%20Pages-blueviolet.svg)](./Combined_PDF/Complete_Classroom_Notes.pdf)
 [![Classroom Notes](https://img.shields.io/badge/Classroom%20Notes-21%20PDFs-red.svg)](#-classroom-notes-handwritten-lecture-series)
 [![Modules](https://img.shields.io/badge/Modules-5%20Core%20Areas-orange.svg)](#)
 [![Topics](https://img.shields.io/badge/Topics-34%20Guides%20%2B%2022%20PDFs-purple.svg)](#)
@@ -10,7 +11,10 @@
 A comprehensive, production-grade study resource and practice suite covering **Quantitative Aptitude**, **Logical Reasoning**, **Data Interpretation**, **Verbal Ability**, and **Classroom Notes**. This repository is designed as a self-paced learning portal containing core concepts, math/grammar formulas, practice problems, and step-by-step solutions for competitive exams (CAT, GRE, GMAT, placements, banking, and civil services).
 
 > [!TIP]
-> 🧠 **Looking for speed-math shortcuts & company exam traps?** Access the **[Aptitude Master Formula & Tricks Sheet (PDF)](./Aptitude_Master_Formula_and_Tricks_Sheet.pdf)** directly in this repository — a 21-page high-yield cheat sheet covering Quantitative Aptitude, Logical Reasoning, Company Aptitude Patterns (TCS NQT, Infosys, Wipro, Deloitte, Accenture), Advanced Shortcuts, and Exam Traps! Alternatively, access the online **[100 Aptitude Tricks PDF](https://drive.google.com/file/d/1a3dBzdESXAnWEauLoUoDEOgVcQGDjKzt/view?usp=sharing)**.
+> 🧠 **Looking for speed-math shortcuts & complete classroom lectures?**
+> - **[All-in-One Combined Classroom Notes (107 Pages PDF)](./Combined_PDF/Complete_Classroom_Notes.pdf)**: Complete 21-chapter lecture compilation with interactive PDF bookmarks!
+> - **[Aptitude Master Formula & Tricks Sheet (21 Pages PDF)](./Aptitude_Master_Formula_and_Tricks_Sheet.pdf)**: High-yield cheat sheet covering Quantitative Aptitude, Logical Reasoning, Company Aptitude Patterns (TCS NQT, Infosys, Wipro, Deloitte, Accenture), Advanced Shortcuts, and Exam Traps!
+> - **[100 Aptitude Tricks PDF](https://drive.google.com/file/d/1a3dBzdESXAnWEauLoUoDEOgVcQGDjKzt/view?usp=sharing)**: Quick online reference on Google Drive.
 
 ---
 
@@ -18,8 +22,9 @@ A comprehensive, production-grade study resource and practice suite covering **Q
 
 - **5 Core Modules**: Quantitative Aptitude, Logical Reasoning, Data Interpretation, Verbal Ability, and Classroom Coaching Notes.
 - **34 Markdown Study Guides**: Discrete chapters targeting specific concepts, formulas, and rules.
+- **All-in-One Combined Lecture PDF**: Complete 107-page unified PDF ([`Complete_Classroom_Notes.pdf`](./Combined_PDF/Complete_Classroom_Notes.pdf)) linking all 21 coaching chapters with embedded outline bookmarks.
 - **Master Formula & Tricks Sheet**: 21-page comprehensive PDF guide covering speed shortcuts, company-specific patterns, and quick-solver tricks.
-- **21 Original Lecture PDFs**: 107 scanned pages of authentic classroom lecture notes covering speed-math tricks, elimination shortcuts, and exam pattern analysis.
+- **21 Chapter Lecture PDFs**: Authentic classroom lecture notes covering speed-math tricks, elimination shortcuts, and exam pattern analysis.
 - **340 Solved Problems**: Exactly 10 practice problems per markdown topic with complete step-by-step solutions.
 - **LaTeX Math Engine**: Clean, readable mathematical equations formatted in native LaTeX.
 
@@ -35,7 +40,7 @@ The study materials are organized into five core subjects. Each topic contains s
 | **Logical Reasoning** | Analytical & Non-Verbal Reasoning, Sequences, Puzzles | 🧠 [Go to Reasoning](#-logical-reasoning) |
 | **Data Interpretation** | Graphical Analysis, Tables, and Data Analysis | 📊 [Go to DI](#-data-interpretation) |
 | **Verbal Ability** | English Grammar, Reading Comprehension, Vocabulary | ✍️ [Go to Verbal](#%EF%B8%8F-verbal-ability) |
-| **Classroom Notes** | 21 Scanned Coaching Lecture PDFs, Shortcuts & Speed Tricks | 🎓 [Go to Classroom Notes](#-classroom-notes-handwritten-lecture-series) |
+| **Classroom Notes** | 21 Scanned Coaching Lecture PDFs + All-in-One 107-Page PDF | 🎓 [Go to Classroom Notes](#-classroom-notes-handwritten-lecture-series) |
 
 ---
 
@@ -112,6 +117,9 @@ This module covers English language proficiency, grammar correctness, comprehens
 ## 🎓 Classroom Notes (Handwritten Lecture Series)
 
 Authentic scanned lecture notes directly from competitive reasoning & aptitude coaching sessions, featuring shortcut rules, speed-tricks, elimination methods, and worked exam examples across 21 PDF chapters (107 pages).
+
+> [!NOTE]
+> 📥 **All-in-One Download**: All 21 chapters are available as a single merged document with interactive bookmarks: **[Complete_Classroom_Notes.pdf (107 Pages)](./Combined_PDF/Complete_Classroom_Notes.pdf)** inside the **[Combined_PDF/](./Combined_PDF/)** directory. The PDF merge automation script is available at [`Combined_PDF/combine_pdfs.py`](./Combined_PDF/combine_pdfs.py).
 
 | Chapter | Topic / Subject | Pages | File Link |
 | :---: | :--- | :---: | :--- |
